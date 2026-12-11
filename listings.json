@@ -51,26 +51,6 @@
     ]
   },
   {
-    "listing": "/people/index.html",
-    "items": [
-      "/people/james-doss-gollin.html",
-      "/people/dongwook-kim.html",
-      "/people/jingyi-chen.html",
-      "/people/true-furrh.html",
-      "/people/dafa-herdiansyah.html",
-      "/people/yuchen-lu.html",
-      "/people/kelsey-murphy.html",
-      "/people/zain-rahman.html",
-      "/people/jonah-schaechter.html",
-      "/people/katlyn-schmeltzer.html",
-      "/people/kyle-olcott.html",
-      "/people/kristina-cibor.html",
-      "/people/alyssa-graham.html",
-      "/people/sophia-prieto.html",
-      "/people/john-cook.html"
-    ]
-  },
-  {
     "listing": "/publications.html",
     "items": [
       "/bibliography/publications/article/baer_designstorm_2026.html",
@@ -106,6 +86,26 @@
       "/bibliography/publications/conference/araujojunior_simposio_2014.html",
       "/bibliography/publications/conference/doss-gollin_simposio_2014.html",
       "/bibliography/publications/forthcoming/pollack_unrefined_2025.html"
+    ]
+  },
+  {
+    "listing": "/people/index.html",
+    "items": [
+      "/people/james-doss-gollin.html",
+      "/people/dongwook-kim.html",
+      "/people/jingyi-chen.html",
+      "/people/true-furrh.html",
+      "/people/dafa-herdiansyah.html",
+      "/people/yuchen-lu.html",
+      "/people/kelsey-murphy.html",
+      "/people/zain-rahman.html",
+      "/people/jonah-schaechter.html",
+      "/people/katlyn-schmeltzer.html",
+      "/people/kyle-olcott.html",
+      "/people/kristina-cibor.html",
+      "/people/alyssa-graham.html",
+      "/people/sophia-prieto.html",
+      "/people/john-cook.html"
     ]
   },
   {
